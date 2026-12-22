@@ -6,7 +6,7 @@
 ² Brigham Young University, Department of Biology
 ³ University of Colorado Boulder
 
-Geological Sciences of America 2026 Poster: https://github.com/lilyeliason/AnSoil-Machine-Learning-Public/blob/main/GSA_Poster.jpg
+View the 2026 Geological Sciences of America Poster "GSA_Poster.jpg" in Repo
 
 Email for inquiries: elily@byu.edu
 
